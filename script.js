@@ -1,11 +1,12 @@
-async function searchLogs() {
-    const response = await fetch("Celedon_City_Gov_logs.log");
-    const logs = await response.text();
-
-    // Search the logs without displaying them
-    const results = logs
-        .split("\n")
-        .filter(line => line.includes("gamecorner"));
-
-    console.log("Matching entries:", results);
-}
+fetch("Celedon_City_Gov_logs.log")
+  .then(response => {
+    if (!response.ok) {
+      throw new Error("Log file not found");
+    }
+    return response.text();
+  })
+  .then(logs => {
+    window.internalRecords = logs;
+    console.log("Records loaded");
+  })
+  .catch(error => console.error(error));
