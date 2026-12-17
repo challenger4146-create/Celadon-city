@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Celadon City | Kanto Region Official Website</title>
+<meta name="claude:search" content="A parody state-government website for Celadon City, the Kanto city from Pokémon FireRed. It covers the Celadon Department Store directory, the Celadon Game Corner prize counter, Erika's Gym, Celadon Mansion and travel routes. Styled like an official .gov state site with a banner, nav, fact tables and FAQ.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Merriweather:wght@700&display=swap">
+<style>
+:root{
+  --bg:#fff;--surface:#f4f7f5;--text:#1b1b1b;--muted:#4f5b57;--line:#cfd8d3;
+  --navy:#12302a;--link:#005ea2;--accent:#2f7d5b;--celadon:#a8d5ba;--banner:#f0f0f0;--onnavy:#fff;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#101614;--surface:#18211e;--text:#e8efec;--muted:#a3b2ac;--line:#2e3d37;
+  --navy:#0a1a16;--link:#7bb8f0;--accent:#6fcf9d;--celadon:#a8d5ba;--banner:#1b2420;--onnavy:#fff;}}
+:root[data-theme="dark"]{
+  --bg:#101614;--surface:#18211e;--text:#e8efec;--muted:#a3b2ac;--line:#2e3d37;
+  --navy:#0a1a16;--link:#7bb8f0;--accent:#6fcf9d;--celadon:#a8d5ba;--banner:#1b2420;--onnavy:#fff;}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.6 "Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--link)}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #2491ff;outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.gov{background:var(--banner);font-size:.8125rem;padding:6px 0;border-bottom:1px solid var(--line)}
+.gov .wrap{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.flag{width:20px;height:14px;background:linear-gradient(90deg,var(--accent) 50%,var(--celadon) 50%);border-radius:2px}
+header.site{background:var(--navy);color:var(--onnavy)}
+header.site .wrap{display:flex;gap:16px;align-items:center;padding-top:18px;padding-bottom:18px}
+header.site svg{flex:none}
+.agency{font:700 1.5rem/1.2 Merriweather,Georgia,serif;margin:0}
+.agency small{display:block;font:400 .875rem "Public Sans",sans-serif;color:var(--celadon);margin-top:4px}
+nav{background:var(--accent)}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap}
+nav a{display:block;padding:12px 16px;color:#fff;text-decoration:none;font-weight:600;font-size:.95rem}
+nav a:hover{background:rgba(0,0,0,.2)}
+.hero{background:var(--surface);border-bottom:1px solid var(--line);padding:44px 0 36px}
+.hero h1{font:700 2.5rem/1.15 Merriweather,Georgia,serif;margin:0 0 12px;color:var(--text)}
+.hero p{max-width:62ch;margin:0 0 20px;color:var(--muted);font-size:1.15rem}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:11px 20px;border-radius:4px;font-weight:700;text-decoration:none;margin-right:8px}
+.btn.alt{background:transparent;color:var(--link);box-shadow:inset 0 0 0 2px var(--link)}
+.grid{display:grid;grid-template-columns:2fr 1fr;gap:36px;padding:36px 0}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.hero h1{font-size:1.9rem}}
+h2{font:700 1.6rem/1.25 Merriweather,Georgia,serif;margin:40px 0 12px;padding-bottom:8px;border-bottom:3px solid var(--celadon)}
+h2:first-child{margin-top:0}
+h3{font-size:1.15rem;margin:22px 0 6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.97rem;margin:10px 0}
+th,td{text-align:left;padding:9px 12px;border:1px solid var(--line);vertical-align:top}
+th{background:var(--surface);font-weight:700}
+caption{text-align:left;font-weight:700;padding:6px 0;color:var(--muted)}
+aside .box{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--accent);padding:16px 18px;margin-bottom:22px}
+aside h2{font-size:1.1rem;border:0;padding:0;margin:0 0 8px}
+aside dl{margin:0}aside dt{font-weight:700;margin-top:10px;font-size:.9rem;color:var(--muted)}aside dd{margin:0}
+.alert{border-left:6px solid #e5a000;background:var(--surface);padding:12px 16px;margin:16px 0}
+details{border:1px solid var(--line);margin:8px 0;background:var(--bg)}
+summary{cursor:pointer;padding:12px 16px;font-weight:700;background:var(--surface)}
+details p{margin:0;padding:12px 16px}
+footer{background:var(--navy);color:var(--onnavy);padding:28px 0;font-size:.9rem;margin-top:20px}
+footer a{color:var(--celadon)}
+footer p{margin:4px 0;max-width:80ch}
+</style>
+</head>
+<body>
+<div class="gov"><div class="wrap"><span class="flag" aria-hidden="true"></span><span>An official website of the Kanto Region. This is a fan-made parody based on <em>Pokémon FireRed</em>.</span></div></div>
+
+<header class="site"><div class="wrap">
+<svg width="56" height="56" viewBox="0 0 56 56" role="img" aria-label="Celadon City seal"><circle cx="28" cy="28" r="26" fill="#a8d5ba" stroke="#fff" stroke-width="2"/><circle cx="28" cy="28" r="20" fill="none" stroke="#12302a" stroke-width="1.5"/><path d="M28 12c9 5 12 14 6 24-2 3-4 5-6 8-2-3-4-5-6-8-6-10-3-19 6-24z" fill="#2f7d5b"/><path d="M28 16v28" stroke="#a8d5ba" stroke-width="1.5"/></svg>
+<p class="agency">Celadon City<small>Office of Municipal Affairs, Region of Kanto</small></p>
+</div></header>
+<nav aria-label="Main"><div class="wrap"><ul>
+<li><a href="#about">About</a></li><li><a href="#store">Department Store</a></li><li><a href="#game-corner">Game Corner</a></li><li><a href="#gym">Gym</a></li><li><a href="#sites">Local Sites</a></li><li><a href="#travel">Getting Here</a></li><li><a href="#faq">FAQ</a></li>
+</ul></div></nav>
+
+<section class="hero"><div class="wrap">
+<h1>Welcome to Celadon City</h1>
+<p>The City of Rainbow Dreams. Home to Kanto’s largest shopping center, an arcade for adults, a Grass-type Gym and a very busy rooftop.</p>
+<a class="btn" href="#store">Plan your shopping trip</a><a class="btn alt" href="#game-corner">Visit the Game Corner</a>
+</div></section>
+
+<main class="wrap"><div class="grid">
+<div>
+<h2 id="about">About Celadon City</h2>
+<p>Celadon City is a major commercial and cultural center in western Kanto. Trainers visit for the Celadon Department Store, the Celadon Game Corner and the Celadon Gym, which awards the Rainbow Badge. The city also hosts a Pokémon Center, a diner and the Celadon Mansion.</p>
+<p>The city sits between Route 7 to the east, which leads to Saffron City, and Route 16 to the west, which leads to the Cycling Road and Fuchsia City.</p>
+
+<h2 id="store">Celadon Department Store</h2>
+<p>The Department Store is the largest retail building in Kanto. It has six floors plus a rooftop. Use the directory below to find what you need.</p>
+<div class="scroll"><table>
+<caption>Store directory</caption>
+<thead><tr><th>Floor</th><th>Department</th><th>What’s available</th></tr></thead>
+<tbody>
+<tr><td>1F</td><td>Service Counter</td><td>Store information and floor guide.</td></tr>
+<tr><td>2F</td><td>Trainer’s Market</td><td>Poké Balls, healing items and Technical Machines (TMs).</td></tr>
+<tr><td>3F</td><td>Video Game Square</td><td>Display area for the latest games and consoles.</td></tr>
+<tr><td>4F</td><td>Wise Man Gifts</td><td>Gift items and Poké Dolls.</td></tr>
+<tr><td>5F</td><td>Drug Store</td><td>Stat-boosting vitamins such as Protein, Iron, Calcium and Carbos.</td></tr>
+<tr><td>Rooftop</td><td>Rooftop Square</td><td>Vending machines for Fresh Water, Soda Pop and Lemonade. Seating is provided.</td></tr>
+</tbody></table></div>
+<div class="alert"><strong>Shopper tip:</strong> Drinks from the rooftop vending machines are a low-cost way to heal Pokémon and are popular as gifts for store staff.</div>
+
+<h2 id="game-corner">Celadon Game Corner</h2>
+<p>The Celadon Game Corner is the city’s licensed arcade, offering slot machines and a prize counter. Visitors need a <strong>Coin Case</strong> to hold coins and can buy coins at the counter. Coins are for in-venue play and prizes only.</p>
+<h3>Prize counter: Pokémon</h3>
+<div class="scroll"><table>
+<caption>Pokémon prizes (FireRed)</caption>
+<thead><tr><th>Prize</th><th>Coins</th></tr></thead>
+<tbody>
+<tr><td>Abra</td><td>180</td></tr>
+<tr><td>Clefairy</td><td>500</td></tr>
+<tr><td>Dratini</td><td>2,800</td></tr>
+<tr><td>Scyther</td><td>5,500</td></tr>
+<tr><td>Porygon</td><td>9,999</td></tr>
+</tbody></table></div>
+<h3>Prize counter: Technical Machines</h3>
+<div class="scroll"><table>
+<caption>TM prizes</caption>
+<thead><tr><th>TM</th><th>Move</th><th>Coins</th></tr></thead>
+<tbody>
+<tr><td>TM13</td><td>Ice Beam</td><td>4,000</td></tr>
+<tr><td>TM23</td><td>Iron Tail</td><td>3,500</td></tr>
+<tr><td>TM24</td><td>Thunderbolt</td><td>4,000</td></tr>
+<tr><td>TM30</td><td>Shadow Ball</td><td>4,500</td></tr>
+<tr><td>TM35</td><td>Flamethrower</td><td>4,000</td></tr>
+</tbody></table></div>
+<div class="alert"><strong>Responsible play notice:</strong> Slot machines run on luck, and some machines pay out more often than others. Watch the reels, set a coin budget and stop when you reach it. Pokémon won at the prize counter cannot be exchanged for coins.</div>
+
+<h2 id="gym">Celadon Gym</h2>
+<p>The Celadon Gym specializes in Grass-type Pokémon. Gym Leader <strong>Erika</strong> awards the <strong>Rainbow Badge</strong> to trainers who win. She is also a perfume maker and tea enthusiast. The Gym entrance is blocked by a tree, so you will need the move Cut to enter.</p>
+<p>Fire-, Flying-, Ice- and Poison-type Pokémon are effective here.</p>
+
+<h2 id="sites">Other local sites</h2>
+<h3>Celadon Mansion</h3>
+<p>This four-story residence is home to the offices of a game development studio. Visit the staff on each floor, and check the rooftop for a Poké Ball containing an Eevee. The Game Designer on the top floor can award a Diploma for completing the regional Pokédex.</p>
+<h3>Pokémon Center</h3>
+<p>Free healing for your team, plus Poké Mart services and PC storage.</p>
+<h3>Celadon Diner</h3>
+<p>A local restaurant for visitors who need a break between shopping and battling.</p>
+</div>
+
+<aside aria-label="Quick facts">
+<div class="box"><h2>City at a glance</h2><dl>
+<dt>Region</dt><dd>Kanto</dd>
+<dt>Nickname</dt><dd>The City of Rainbow Dreams</dd>
+<dt>Gym type</dt><dd>Grass</dd>
+<dt>Gym Leader</dt><dd>Erika</dd>
+<dt>Badge</dt><dd>Rainbow Badge</dd>
+<dt>Landmarks</dt><dd>Department Store, Game Corner, Celadon Mansion</dd>
+</dl></div>
+<div class="box" id="travel"><h2>Getting here</h2><dl>
+<dt>From Saffron City</dt><dd>Head west on Route 7.</dd>
+<dt>From Fuchsia City</dt><dd>Take the Cycling Road north via Route 16, or travel through Route 17 and Route 18.</dd>
+<dt>Nearby</dt><dd>Lavender Town and Route 8 connect through Saffron City.</dd>
+<dt>Services</dt><dd>Pokémon Center, Poké Mart (Department Store, 2F)</dd>
+</dl></div>
+<div class="box"><h2>Quick links</h2><ul>
+<li><a href="#store">Store directory</a></li><li><a href="#game-corner">Prize counter</a></li><li><a href="#gym">Gym information</a></li><li><a href="#faq">Visitor FAQ</a></li></ul></div>
+</aside>
+</div>
+
+<section id="faq" style="padding-bottom:20px">
+<h2>Visitor FAQ</h2>
+<details><summary>How do I get a Coin Case?</summary><p>The Coin Case is obtained in Celadon City. You will need it before you can play at the Game Corner.</p></details>
+<details><summary>Which floor has the TMs?</summary><p>Technical Machines are sold on the 2nd floor in the Trainer’s Market. More TMs are available as prizes at the Game Corner.</p></details>
+<details><summary>Where can I raise my Pokémon’s stats?</summary><p>Visit the 5th floor Drug Store for vitamins that permanently raise a Pokémon’s stats.</p></details>
+<details><summary>Why can’t I enter the Gym?</summary><p>A tree blocks the entrance. Use Cut from a Pokémon on your team to clear it.</p></details>
+<details><summary>Where is the Eevee?</summary><p>It is in a Poké Ball on the roof of Celadon Mansion. Look behind the building and take the stairs.</p></details>
+</section>
+</main>
+
+<footer><div class="wrap">
+<p><strong>Celadon City, Region of Kanto</strong></p>
+<p>This is an unofficial fan page created for entertainment. It is not affiliated with any government, with Nintendo, Game Freak or The Pokémon Company. Information is based on <em>Pokémon FireRed</em>.</p>
+<p><a href="#about">Back to top</a></p>
+</div></footer>
+</body>
+</html>
