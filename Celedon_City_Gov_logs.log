@@ -635,7 +635,7 @@
 192.0.2.141 - - [01/Nov/2026:06:41:32 -0800] "GET /now-playing HTTP/1.1" host="kanto-radio.test" status=304 bytes=18312 referer="https://berry-market.test/"
 192.0.2.13 - - [01/Nov/2026:22:13:30 -0800] "GET /lost-and-found HTTP/1.1" host="route7-bulletin.test" status=301 bytes=9124 referer="https://kanto-radio.test/"
 192.0.2.120 - - [02/Nov/2026:04:58:24 -0800] "GET /listen HTTP/1.1" host="kanto-radio.test" status=301 bytes=6243 referer="https://gamecorner-help.test/"
-192.0.2.97 - - [02/Nov/2026:07:40:23 -0800] "GET /login HTTP/1.1" host="celadon-game-corner.test" status=200 bytes=2841 referer="https://pokegear-forum.test/threads/recent"
+192.0.2.97 - - [02/Nov/2026:07:40:23 -0800] "GET /login HTTP/1.1" host="https://challenger4146-create.github.io/Celadon-Game-corner/#login" status=200 bytes=2841 referer="https://pokegear-forum.test/threads/recent"
 192.0.2.36 - - [01/Nov/2026:21:16:00 -0800] "POST /now-playing HTTP/1.1" host="kanto-radio.test" status=404 bytes=13231 referer="-"
 192.0.2.143 - - [01/Nov/2026:22:11:15 -0800] "POST /specials HTTP/1.1" host="celadon-dept-store.test" status=301 bytes=9528 referer="https://pokegear-forum.test/"
 192.0.2.199 - - [01/Nov/2026:15:06:40 -0800] "HEAD /tracking HTTP/1.1" host="kanto-post.test" status=200 bytes=11376 referer="-"
